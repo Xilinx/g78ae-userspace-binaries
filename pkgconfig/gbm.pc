@@ -1,0 +1,11 @@
+prefix=/usr
+includedir=${prefix}/include
+libdir=${prefix}/lib
+
+gbmbackendspath=/usr/lib/gbm
+
+Name: gbm
+Description: Mali gbm library
+Version: 51.0.0
+Libs: -L${libdir} -lgbm
+Cflags: -I${includedir}
