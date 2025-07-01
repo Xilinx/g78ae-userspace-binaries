@@ -1,0 +1,10 @@
+prefix=/usr
+includedir=${prefix}/include
+libdir=${prefix}/lib
+
+Name: egl
+Description: Mali EGL library
+Version: 51.0.0
+Libs: -L${libdir} -lEGL
+Libs.private: -lpthread -pthread -lm
+Cflags: -I${includedir}
